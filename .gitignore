@@ -10,7 +10,9 @@ coverage/
 # IDE
 .idea/
 .vscode/
-
+.agents/
+.pi/
+.omp/
 # OS
 .DS_Store
 Thumbs.db
