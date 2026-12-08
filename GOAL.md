@@ -1,4 +1,4 @@
-# GOAL.md - Mục tiêu Tự Tiến Hóa (v3.2)
+# GOAL.md - Mục tiêu Tự Tiến Hóa (v3.3)
 
 ## 1. MỤC TIÊU TỔ QUAN
 
@@ -251,7 +251,8 @@ Mục tiêu của GOAL.md là định nghĩa bản thiết kế cho việc tự 
 **Lịch sử sửa đổi**:
 - v3.1: Round 19 đã commit nhưng KHÔNG cập nhật nội dung `AGENTS.md` và `AUTO-CONTINUE.md` — vi phạm Section 3 quy tắc "tiến hóa toàn bộ các file".
 - v3.2: Viết lại toàn bộ GOAL.md để ràng buộc chặt chẽ hơn: bắt buộc cập nhật AGENTS.md và AUTO-CONTINUE.md mỗi vòng, thêm pre-commit self-check, thêm quy tắc ceiling, tách Quality Gate theo loại file.
+- v3.3: Bổ sung skill `prompt-craft` (triết lý Lauren Poteto - 8 nguyên tắc + 12 prompt thực tế), thêm Section 6.4 vào AGENTS.md, cập nhật bảng cross-reference Section 13.1, đồng bộ README.md skills table.
 
-**Trạng thái**: Vòng 21 đã hoàn thành (2026-06-23). Tất cả 7 file đã được xử lý: AGENTS.md (569 lines, 19 sections), AUTO-CONTINUE.md (308 lines), GOAL.md (v3.2), skills/ (13 files, 100% metadata consistency), docs/AGENT_METRICS.md, docs/AGENT_PROFILE.md, docs/EVOLUTION.md. Sẵn sàng cho Vòng 22.
+**Trạng thái**: Vòng 21 đã hoàn thành (2026-06-23). Vòng 22 đã hoàn thành. Tất cả 7 file đã được xử lý: AGENTS.md (586 lines, 20 sections), AUTO-CONTINUE.md (308 lines), GOAL.md (v3.3), skills/ (14 files, 100% metadata consistency), docs/AGENT_METRICS.md, docs/AGENT_PROFILE.md, docs/EVOLUTION.md. Sẵn sàng cho Vòng 23: real deployment test with audit.
 
-**Vòng 22 (Đang thực hiện)**: Hoàn thành full cycle kiểm tra tất cả 7 file, xác thực metadata consistency của skills/, chuẩn bị Round 23: real deployment test with audit, cập nhật metrics sau mỗi vòng.
+**Vòng 23 (Đang thực hiện)**: Bổ sung skill `prompt-craft` (triết lý Lauren Poteto), tích hợp Section 6.4 vào AGENTS.md, cập nhật cross-reference, docs/ và README.md. Chuẩn bị Round 24: real deployment test with audit, cập nhật metrics sau mỗi vòng.

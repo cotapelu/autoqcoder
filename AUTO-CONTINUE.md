@@ -275,6 +275,7 @@ All behavioral guidelines, standards, and frameworks are defined in AGENTS.md. R
 |-------|-------------------|
 | Code Preservation | Section 4 |
 | Mental Testing | Section 6 |
+| Prompt Craft (Lauren Poteto) | Section 6.4 |
 | Strict Mode / No Hallucination | Section 6 |
 | Testing Pipeline (27 Gates) | Section 7 |
 | System Audit Framework | Section 8 |

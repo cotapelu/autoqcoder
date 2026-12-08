@@ -59,12 +59,12 @@ npx autoqcoder quality
 | `AGENTS.md` | Self-Optimizing Prompt Engine (v3.0) - 主要 pháp luật |
 | `AUTO-CONTINUE.md` | Autonomous Continuous Improvement Workflow (v3.0) |
 | `GOAL.md` | Evolution goals, success criteria, roadmap (v3.1) |
-| `skills/*.md` | Skill definitions (13 skills for different domains) |
+| `skills/*.md` | Skill definitions (14 skills for different domains) |
 | `docs/AGENT_METRICS.md` | Performance tracking and evolution metrics |
 | `docs/AGENT_PROFILE.md` | Self-awareness, weaknesses, risk register |
 | `docs/EVOLUTION.md` | Evolution roadmap, trajectory, phase status |
 
-## Skills (13 total)
+## Skills (14 total)
 
 | Skill | Domain | Section |
 |-------|--------|---------|
@@ -81,6 +81,7 @@ npx autoqcoder quality
 | `system-audit` | System Audit | AGENTS.md Section 8 |
 | `push-guide` | 27-Gate Pipeline | AGENTS.md Section 15 |
 | `test-rule` | Test Generation | AGENTS.md Section 7 |
+| `prompt-craft` | Prompt Craft (Lauren Poteto) | AGENTS.md Section 6.4, 13.1 |
 
 ## Quality Gates
 

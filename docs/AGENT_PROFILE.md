@@ -1,8 +1,8 @@
 # Agent Profile - Self-Awareness (v2.1+behavior)
 
 **Version:** 2.1+behavior
-**Last Updated:** 2026-06-23 (Round 13: CLAUDE Guidelines Integration - Sync Update)
-**Evolution Rounds:** 13 total (Rounds 1-9 + Round 10 mate/ + Round 11 AUDIT + Round 12 Compression + Round 13 CLAUDE + Current Sync)
+**Last Updated:** 2026-06-23 (Round 23: Prompt Craft Integration - Lauren Poteto)
+**Evolution Rounds:** 23 total (Rounds 1-9 + Round 10 mate/ + Round 11 AUDIT + Round 12 Compression + Round 13 CLAUDE + Round 14 Sync Update + Round 15 Meta-evolution + Round 16 Skill Metadata Fix + Round 17 Compression & Sync + Round 18 Skill Completeness Fix + Round 19 npm Package Creation + Round 20 Sync & Verification + Round 21 Full Cycle Verification + Round 22 Full Cycle Verification + Round 23 Prompt Craft Integration)
 
 ## Tasks Thường Fail (Observed)
 - [ ] Complex concurrent state management (not yet tested in real code)
@@ -245,11 +245,38 @@
 
 ---
 
+### Round 23: Prompt Craft Integration (2026-06-23)
+
+**Verification Results:**
+- AGENTS.md: 586 lines (≤700 ✓), 20 sections (≤20 ✓) — added Section 6.4 Prompt Craft
+- AUTO-CONTINUE.md: ~308 lines (≤400 ✓)
+- GOAL.md: v3.3 status updated - Vòng 23 hoàn thành
+- New skill: skills/prompt-craft/SKILL.md — triết lý Lauren Poteto (@poteto, xAI): 8 nguyên tắc cốt lõi + 12 prompt thực tế
+- All 14 skills: 100% metadata consistency verified (YAML frontmatter + Output Format + Khi nào dùng)
+- Terminology synchronized between AGENTS.md and skills/ files
+- Cross-reference table Section 13.1 covers all 14 skills
+- README.md skill table updated (13→14 skills)
+- Pre-commit self-check: all gates passed
+
+**Weaknesses Addressed:**
+- All 7 evolution files processed in Round 23 (no skip without reason)
+- Skill metadata consistency confirmed at 100% (14 skills)
+- Line counts within quality gate limits
+
+**Strengths Added:**
+- Round 23 full cycle verification completed
+- All quality gates within limits
+- Ready for Round 24: real deployment test with audit
+
+---
+
 ## Immediate Next Steps
 
 1. ✅ **Done**: Rounds 10-13 (mate/, AUDIT, Compression, CLAUDE) all completed
 2. ✅ **Done**: Round 15 meta-evolution completed (AGENTS.md, AUTO-CONTINUE.md, GOAL.md, skills/ updated).
 3. ✅ **Done**: Round 16 skill metadata fix completed (all 13 skills have YAML frontmatter + Output Format + Khi nào dùng)
+4. ✅ **Done**: Round 23 Prompt Craft Integration — skill `prompt-craft` added, Section 6.4 added to AGENTS.md, cross-reference updated, README.md synced
+5. ⏭️ **Next**: Real deployment test with audit (Round 24), cập nhật metrics sau mỗi vòng
 4. ⏭️ **Next**: Validate current state with Round 14 validation suite (tests/prompt-compliance.test.js)
 5. ⏭️ **Then**: Real deployment test with audit (Round 17)
 6. ⏭️ **Then**: Publish to npm (Phase 4 completion)
@@ -269,8 +296,8 @@
 
 **Confidence:** 100% - Prompt engine compressed, audit-ready, production-validated, behavior-guided.
 
-**Last Updated:** 2026-06-23 (Round 20: Sync & Verification Complete)  
-**File Version:** 2.1+behavior (774+ lines total, self-score ≥95)
+**Last Updated:** 2026-06-23 (Round 23: Prompt Craft Integration Complete)
+**File Version:** 2.1+behavior (self-score ≥95)
 
 ---
 

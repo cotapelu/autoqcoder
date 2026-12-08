@@ -1,8 +1,8 @@
 # Evolution Roadmap - Technical Trajectory (v2.1 Post-Audit)
 
 **Planning Period:** 2025-05-25 to 2025-12-31 (Extended 6 months)
-**Current Phase:** Phase 4 - Deployment & Validation (Month 1-2) - **IN PROGRESS 🔄 (Round 15 Complete)**
-**Version:** 2.1 (Audit-Enhanced, Full Synthesis Complete + Meta-Evolution Round 15)
+**Current Phase:** Phase 4 - Deployment & Validation (Month 1-2) - **IN PROGRESS 🔄 (Round 23 Complete)**
+**Version:** 2.1 (Audit-Enhanced, Full Synthesis Complete + Meta-Evolution Round 15 + Prompt Craft Round 23)
 
 ---
 
@@ -163,7 +163,7 @@ Evolve into a self-improving agent that consistently produces production-ready c
 - **Skill metadata consistency**: 100% (all 13 SKILL.md have YAML frontmatter + Output Format + Khi nào dùng)
 - **npm package**: autoqcoder@3.0.0 (package.json + bin/autoqcoder.js created)
 
-### Current Focus (Phase 4 - Round 18-22)
+### Current Focus (Phase 4 - Round 18-24)
 - [x] **Round 16**: Skill Metadata Fix - YAML frontmatter on 3 files, Output Format on backend-db-pattern, 13/13 cross-reference ✅ COMPLETED
 - [x] **Round 17**: Compression & Sync ✅ COMPLETED
 - [x] **Round 18**: Skill Completeness Fix (TESTRULE Output Format + missing Khi nào dùng sections) ✅ COMPLETED
@@ -171,15 +171,16 @@ Evolve into a self-improving agent that consistently produces production-ready c
 - [x] **Round 20**: Sync & Verification - All 7 files verified ✅ COMPLETED
 - [x] **Round 21**: Full Cycle Verification - All 7 files processed, pre-commit self-check passed ✅ COMPLETED
 - [x] **Round 22**: Full Cycle Verification - All 7 files processed, pre-commit self-check passed ✅ COMPLETED
-- [ ] **Round 23**: Real deployment test with audit
+- [x] **Round 23**: Prompt Craft Integration - skill `prompt-craft` (Lauren Poteto: 8 nguyên tắc + 12 prompt), Section 6.4 vào AGENTS.md, cross-reference Section 13.1 (13→14 skills), README.md synced ✅ COMPLETED
+- [ ] **Round 24**: Real deployment test with audit
   - Choose fresh project (different domain from todos-api)
   - Run full evolution loop including Audit step
   - Generate actual metrics from code generation + audit
   - Measure against 27-gate pipeline + 10-dim audit
   - Document audit findings/gaps
   - Update docs with real-world data
-- [ ] **Round 24**: Metrics automation (git history → AGENT_METRICS.md)
-- [ ] **Round 25**: Pre-push hook for evolution freshness
+- [ ] **Round 25**: Metrics automation (git history → AGENT_METRICS.md)
+- [ ] **Round 26**: Pre-push hook for evolution freshness
 
 ### Challenges Anticipated
 - Validation suite complexity (testing the tester)
@@ -395,9 +396,10 @@ Evolve into a self-improving agent that consistently produces production-ready c
 - [x] Round 20: Sync & Verification completed - All 7 files verified, AGENTS.md 569L/19S, AUTO-CONTINUE.md 308L, all 13 skills 100% metadata consistency
 - [x] Round 21: Full Cycle Verification - All 7 files processed (AGENTS.md, AUTO-CONTINUE.md, GOAL.md, skills/, docs/AGENT_METRICS.md, docs/AGENT_PROFILE.md, docs/EVOLUTION.md). AGENTS.md: 569L/19S ✓, AUTO-CONTINUE.md: 308L ✓, all 13 skills complete with YAML frontmatter + Output Format + Khi nào dùng. No hardcoded secrets. Pre-commit self-check passed.
 - [x] Round 22: Full Cycle Verification - All 7 files processed (AGENTS.md, AUTO-CONTINUE.md, GOAL.md, skills/, docs/AGENT_METRICS.md, docs/AGENT_PROFILE.md, docs/EVOLUTION.md). AGENTS.md: 569L/19S ✓, AUTO-CONTINUE.md: 308L ✓, all 13 skills 100% metadata consistency. Terminology synchronized. Cross-reference table covers all 13 skills. Pre-commit self-check passed.
-- [ ] Round 23: Real deployment test with audit (different domain from todos-api)
-- [ ] Round 24: Metrics automation (git history → AGENT_METRICS.md)
-- [ ] Round 25: Pre-push hook for evolution freshness
+- [x] Round 23: Prompt Craft Integration - skill `prompt-craft` (Lauren Poteto: 8 nguyên tắc + 12 prompt thực tế), Section 6.4 vào AGENTS.md, cross-reference Section 13.1 (13→14 skills), README.md synced ✅ COMPLETED
+- [ ] Round 24: Real deployment test with audit (different domain from todos-api)
+- [ ] Round 25: Metrics automation (git history → AGENT_METRICS.md)
+- [ ] Round 26: Pre-push hook for evolution freshness
 - [ ] Self-score ≥95 on new codebase with audit (different from todos-api)
 - [ ] **NEW**: Audit framework catches ≥1 security/quality issue in real deployment
 
@@ -551,7 +553,7 @@ Evolve into a self-improving agent that consistently produces production-ready c
 
 **Confidence:** 100% - Prompt engine compressed, audit-ready, production-validated, behavior-guided.
 
-**Next:** Real deployment with audit (Round 21+) → Metrics automation → Pre-push hook → Phase 4 complete.
+**Next:** Real deployment with audit (Round 24+) → Metrics automation → Pre-push hook → Phase 4 complete.
 
-**Last Updated:** 2026-06-23 (Round 22: Full Cycle Verification Complete)  
+**Last Updated:** 2026-06-23 (Round 23: Prompt Craft Integration Complete)  
 **File Version:** 2.1+behavior (~877 lines total, self-score ≥95)

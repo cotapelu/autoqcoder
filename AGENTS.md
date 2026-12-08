@@ -171,6 +171,22 @@ If missing → VIẾT THÊM.
 
 ---
 
+### 6.4 Prompt Craft (Lauren Poteto) — Triết lý giao tiếp với AI
+**Khi nào dùng:** Giao tiếp với AI Agent cho việc viết mã, sửa lỗi, tái cấu trúc dự án; cần viết prompt rõ ràng, dễ hiểu, có thể sao chép sử dụng ngay; muốn đặt mục tiêu lớn, tham vọng; muốn kiểm chứng kết quả bằng bằng chứng thực tế; muốn chuyển những lỗi lặp lại thành Skill/quy tắc Lint/kiểm tra tự động; khi tài liệu hướng dẫn AI quá dài và cần tinh giản.
+
+**Nội dung:** Xem `skills/prompt-craft/SKILL.md` — 8 nguyên tắc cốt lõi + 12 prompt thực tế (tổng hợp tư tưởng của Lauren @poteto, xAI):
+
+1. Đặt mục tiêu lớn đến mức tưởng như phi thực tế.
+2. Yêu cầu AI diễn đạt lại mục tiêu bằng lời của nó trước khi làm.
+3. Đừng chỉ yêu cầu AI thực hiện những thay đổi nhỏ nhất — xử lý nguyên nhân, không chỉ triệu chứng.
+4. Thêm cụm từ "Dựa trên bằng chứng thực tế" (Be empirical) vào prompt.
+5. Học thêm thuật ngữ chuyên ngành để biết cách đặt câu hỏi tốt hơn.
+6. Tài liệu hướng dẫn quá dài đôi khi khiến AI hoạt động kém hơn — chuyển thành mã/Lint/test.
+7. Bắt đầu đơn giản, quan sát lỗi lặp lại rồi chuyển chúng thành kiểm tra tự động.
+8. pstack chỉ là giải pháp tạm thời, các quy trình cứng nhắc sẽ sớm lỗi thời.
+
+**Công thức 4 bước hàng ngày:** (1) Nói rõ mục tiêu → (2) Thống nhất cách hiểu → (3) Thực hiện và kiểm chứng bằng dữ liệu thực tế → (4) Chuẩn hóa những gì đã học được thành Skill/Lint/test.
+
 ## 7. TESTING & QUALITY ASSURANCE
 
 ### 7.1 Test Generation
@@ -384,12 +400,12 @@ frontend/
 
 ---
 
-## 13. SKILL INTEGRATION (10 Skills)
+## 13. SKILL INTEGRATION (14 Skills)
 
 **Frontend**: `angular-modular-architect`, `react-architect`
 **Backend**: `go-architect`, `python-architect`, `rust-architect`, `dotnet-modular-architect`
 **Fullstack**: `erp-architect` (BE .NET + FE Angular)
-**Specialized**: `backend-db-pattern` (4 Steps to Database), `iam-platform-layer` (Auth/Authorization), `code-review` (Vibe-cleaner cleanup), `system-audit` (10-dim system audit), `push-guide` (27-gate pipeline), `test-rule` (production-grade testing)
+**Specialized**: `backend-db-pattern` (4 Steps to Database), `iam-platform-layer` (Auth/Authorization), `code-review` (Vibe-cleaner cleanup), `system-audit` (10-dim system audit), `push-guide` (27-gate pipeline), `test-rule` (production-grade testing), `prompt-craft` (Prompt Craft Lauren Poteto: 8 nguyên tắc + 12 prompt thực tế)
 
 **Use each skill when appropriate**. Output formats trong từng skill file.
 
@@ -406,6 +422,7 @@ frontend/
 | Section 16 (Collaborative Review) | `code-review` | Code review checklist |
 | Fullstack ERP | `erp-architect` | End-to-end ERP architecture |
 | IAM Platform | `iam-platform-layer` | Identity & Access Management platform layer |
+| Section 6.4 (Prompt Craft) | `prompt-craft` | Prompt Craft — 8 nguyên tắc Lauren Poteto + 12 prompt thực tế |
 
 **Skill Selection Rule**: Khi modify code trong domain nào, phải đọc skill file tương ứng trước.
 

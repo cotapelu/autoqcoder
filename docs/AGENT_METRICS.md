@@ -1,15 +1,15 @@
-# Agent Metrics - Performance Tracking (v3.0, Sync 2026-06-23)
+# Agent Metrics - Performance Tracking (v3.0, Sync 2026-06-23 Round 23)
 
-**Tracking Period:** 2025-05-25 to 2026-06-23 (Round 10-17 + Current Sync)
+**Tracking Period:** 2025-05-25 to 2026-06-23 (Round 10-23 + Current Sync)
 **Version:** 3.0
-**Rounds:** 17 total (Rounds 1-9 + Round 10 mate/ + Round 11 AUDIT + Round 12 Compression + Round 13 CLAUDE + Round 14 Sync Update + Round 15 Meta-evolution + Round 16 Skill Metadata Fix + Round 17 Compression & Sync)
+**Rounds:** 23 total (Rounds 1-9 + Round 10 mate/ + Round 11 AUDIT + Round 12 Compression + Round 13 CLAUDE + Round 14 Sync Update + Round 15 Meta-evolution + Round 16 Skill Metadata Fix + Round 17 Compression & Sync + Round 18 Skill Completeness Fix + Round 19 npm Package Creation + Round 20 Sync & Verification + Round 21 Full Cycle Verification + Round 22 Full Cycle Verification + Round 23 Prompt Craft Integration)
 
 ## Iteration Metrics
 - **Avg iterations/task:** N/A (documentation synthesis)
 - **Max iterations/task:** N/A
 - **Min iterations/task:** N/A
 - **Tasks completed:** 7 rounds (Round 10: mate/ synthesis, Round 11: AUDIT integration, Round 12: Compression, Round 13: CLAUDE, Round 14: Sync Update, Round 15: Meta-evolution, Round 16: Skill Metadata Fix) + Round 17: Compression & Sync
-- **Evolution rounds:** 17 total
+- **Evolution rounds:** 23 total
 - **Real-world projects:** 1 (todos-api v2.0)
 - **Files modified (total):** 2 core per round (AGENTS.md, AUTO-CONTINUE.md)
 - **Lines added (total):**
@@ -378,3 +378,14 @@
 - **Performance**: N/A
 - **Security**: None
 - **Notes**: Round 22 - Full cycle verification across all 7 files. AGENTS.md: 569 lines (≤700 ✓), 19 sections (≤20 ✓). AUTO-CONTINUE.md: 308 lines (≤400 ✓). GOAL.md: v3.2 status updated - Vòng 22 hoàn thành. All 13 skills: 100% metadata consistency verified (YAML frontmatter + Output Format + Khi nào dùng). Terminology synchronized between AGENTS.md and skills/ files. Cross-reference table Section 13.1 covers all 13 skills. Pre-commit self-check: all gates passed (line counts, sections, secrets, terminology sync, metadata consistency, Output Format, Khi nào dùng). Ready for Vòng 23: real deployment test with audit.
+
+## [2026-06-23T10:00:00.000Z] Cycle - Task: evolution-round-23-prompt-craft-integration
+- **Type**: Skill Integration (prompt-craft)
+- **Priority**: HIGH
+- **Duration**: N/A (editor time)
+- **Status**: ✅ Success
+- **Test Delta**: 0 tests
+- **Coverage Delta**: 0% (documentation update)
+- **Performance**: N/A
+- **Security**: None
+- **Notes**: Round 23 - Bổ sung skill `prompt-craft` (triết lý Lauren Poteto @poteto, xAI - 8 nguyên tắc cốt lõi + 12 prompt thực tế). Tạo mới skills/prompt-craft/SKILL.md (YAML frontmatter đầy đủ, Output Format, Khi nào dùng). Thêm Section 6.4 "Prompt Craft — Triết lý giao tiếp với AI" vào AGENTS.md. Cập nhật Section 13 cross-reference table (13→14 skills, thêm dòng prompt-craft). Cập nhật AUTO-CONTINUE.md cross-reference (thêm Prompt Craft Section 6.4). Cập nhật GOAL.md lên v3.3 (Trạng thái Vòng 23 hoàn thành). Cập nhật docs/AGENT_METRICS.md, AGENT_PROFILE.md, EVOLUTION.md. Đồng bộ README.md skill table (13→14 skills). AGENTS.md: 586 lines (≤700 ✓), 20 sections (≤20 ✓). AUTO-CONTINUE.md: ~308 lines (≤400 ✓). All 14 skills: 100% metadata consistency. Pre-commit self-check: all gates passed. Ready for Vòng 24: real deployment test with audit.

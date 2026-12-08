@@ -3,48 +3,52 @@
   "phases": [
     {
       "id": "phase-1",
-      "name": "Round 21 - Evolution Cycle",
+      "name": "Round 23 - Prompt Craft (Lauren) Integration",
       "tasks": [
         {
           "id": "task-1",
-          "content": "Update docs/AGENT_METRICS.md with Round 21 metrics",
-          "status": "in_progress",
-          "notes": "Health score, evolution rate, test deltas, all gates verified"
+          "content": "Read existing skill files to match format (frontmatter, Output Format, Khi nào dùng)",
+          "status": "completed"
         },
         {
           "id": "task-2",
-          "content": "Update docs/AGENT_PROFILE.md with Round 21 weaknesses",
-          "status": "pending",
-          "notes": "New weaknesses, fragile modules, risk register"
+          "content": "Create skills/prompt-craft/SKILL.md (8 principles + 12 prompts, Vietnamese)",
+          "status": "completed"
         },
         {
           "id": "task-3",
-          "content": "Update docs/EVOLUTION.md with Round 21 phase status",
-          "status": "pending",
-          "notes": "Roadmap, trajectory, phase status"
+          "content": "Integrate into AGENTS.md (Section 6.4 + Section 13 skill table 13->14)",
+          "status": "completed"
         },
         {
           "id": "task-4",
-          "content": "Update GOAL.md to mark Round 21 complete",
-          "status": "pending",
-          "notes": "Mark status as complete"
+          "content": "Update AUTO-CONTINUE.md cross-references",
+          "status": "completed"
         },
         {
           "id": "task-5",
-          "content": "Run pre-commit self-check (Section 3.4 GOAL.md)",
-          "status": "pending",
-          "notes": "All gates must pass before commit"
+          "content": "Update GOAL.md (v3.3 status Round 23)",
+          "status": "completed"
         },
         {
           "id": "task-6",
-          "content": "Git commit Round 21",
-          "status": "pending",
-          "notes": "chore: evolution round 21 - <description>"
+          "content": "Update docs/AGENT_METRICS.md, AGENT_PROFILE.md, EVOLUTION.md",
+          "status": "completed"
+        },
+        {
+          "id": "task-7",
+          "content": "Sync README.md skill table",
+          "status": "completed"
+        },
+        {
+          "id": "task-8",
+          "content": "Run surface-level checks (line counts, sections, secrets) then commit",
+          "status": "in_progress"
         }
       ]
     }
   ],
-  "nextTaskId": 7,
+  "nextTaskId": 9,
   "nextPhaseId": 2,
-  "updatedAt": "2026-10-21T04:23:23.080Z"
+  "updatedAt": "2026-12-08T02:47:26.797Z"
 }
