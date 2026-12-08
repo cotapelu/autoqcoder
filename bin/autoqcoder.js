@@ -42,7 +42,7 @@ function cmdInstall() {
       copyFile(src, dest);
     }
   }
-  const skillsDir = path.join(targetDir, 'skills');
+  const skillsDir = path.join(targetDir, '.agents', 'skills');
   ensureDir(skillsDir);
   const srcSkills = path.join(PROJECT_ROOT, 'skills');
   if (fs.existsSync(srcSkills)) {
